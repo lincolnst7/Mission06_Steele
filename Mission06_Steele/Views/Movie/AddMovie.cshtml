@@ -1,0 +1,57 @@
+@model Mission06_Steele.Models.Movie
+
+<h2>Add a Movie</h2>
+
+<form asp-action="AddMovie" method="post">
+
+    <label asp-for="Category"></label>
+    <input asp-for="Category" />
+    <span asp-validation-for="Category" style="color:red"></span>
+    <br />
+
+    <label asp-for="Title"></label>
+    <input asp-for="Title" />
+    <span asp-validation-for="Title" style="color:red"></span>
+    <br />
+
+    <label asp-for="Year"></label>
+    <input asp-for="Year" />
+    <span asp-validation-for="Year" style="color:red"></span>
+    <br />
+
+    <label asp-for="Director"></label>
+    <input asp-for="Director" />
+    <span asp-validation-for="Director" style="color:red"></span>
+    <br />
+
+    <label asp-for="Rating"></label>
+    <select asp-for="Rating">
+        <option value="">Select a Rating</option>
+        <option>G</option>
+        <option>PG</option>
+        <option>PG-13</option>
+        <option>R</option>
+    </select>
+    <span asp-validation-for="Rating" style="color:red"></span>
+    <br />
+
+    <label asp-for="Edited"></label>
+    <select asp-for="Edited">
+        <option value="">Select One</option>
+        <option value="true">Yes</option>
+        <option value="false">No</option>
+    </select>
+    <br />
+
+    <label asp-for="LentTo"></label>
+    <input asp-for="LentTo" />
+    <br />
+
+    <label asp-for="Notes"></label>
+    <input asp-for="Notes" maxlength="25"/>
+    <span asp-validation-for="Notes" style="color:red"></span>
+    <br />
+
+    <button type="submit">Submit</button>
+
+</form>
