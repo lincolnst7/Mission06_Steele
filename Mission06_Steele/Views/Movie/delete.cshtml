@@ -1,0 +1,29 @@
+@model Mission06_Steele.Models.Movie
+
+@{
+    ViewData["Title"] = "Delete Movie";
+}
+
+<h2>Delete Movie</h2>
+
+<div class="alert alert-warning">
+    Are you sure you want to delete the following movie?
+</div>
+
+<table class="table table-bordered">
+    <tr><th>Category</th><td>@Model.Category?.CategoryName</td></tr>
+    <tr><th>Title</th><td>@Model.Title</td></tr>
+    <tr><th>Year</th><td>@Model.Year</td></tr>
+    <tr><th>Director</th><td>@Model.Director</td></tr>
+    <tr><th>Rating</th><td>@Model.Rating</td></tr>
+    <tr><th>Edited</th><td>@(Model.Edited ? "Yes" : "No")</td></tr>
+    <tr><th>Copied To Plex</th><td>@(Model.CopiedToPlex ? "Yes" : "No")</td></tr>
+    <tr><th>Lent To</th><td>@Model.LentTo</td></tr>
+    <tr><th>Notes</th><td>@Model.Notes</td></tr>
+</table>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="MovieId" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

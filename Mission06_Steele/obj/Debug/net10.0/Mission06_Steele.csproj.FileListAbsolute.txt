@@ -212,3 +212,4 @@
 /Users/lincolnsteele/Desktop/IS Jr Core/IS 413/Mission Assignments/Mission06_Steele/Mission06_Steele/obj/Debug/net10.0/Mission06_Steele.genruntimeconfig.cache
 /Users/lincolnsteele/Desktop/IS Jr Core/IS 413/Mission Assignments/Mission06_Steele/Mission06_Steele/obj/Debug/net10.0/ref/Mission06_Steele.dll
 /Users/lincolnsteele/Desktop/IS Jr Core/IS 413/Mission Assignments/Mission06_Steele/Mission06_Steele/obj/Debug/net10.0/compressed/u2h48rva4t-{0}-0rqh5es4yk-0rqh5es4yk.gz
+/Users/lincolnsteele/Desktop/IS Jr Core/IS 413/Mission Assignments/Mission06_Steele/Mission06_Steele/obj/Debug/net10.0/Mission06_Steele.sourcelink.json

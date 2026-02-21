@@ -1,13 +1,15 @@
 using Microsoft.EntityFrameworkCore;
 
-namespace Mission06_Steele.Models;
-
-public class MovieContext : DbContext
+namespace Mission06_Steele.Models
 {
-    public MovieContext(DbContextOptions<MovieContext> options)
-        : base(options)
+    public class MovieContext : DbContext
     {
-    }
+        public MovieContext(DbContextOptions<MovieContext> options)
+            : base(options)
+        {
+        }
 
-    public DbSet<Movie> Movies { get; set; }
+        public DbSet<Movie> Movies { get; set; }
+        public DbSet<Category> Categories { get; set; }
+    }
 }

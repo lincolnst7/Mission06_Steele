@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mission06_Steele")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0dbc1eef6edce329cee6ef83f63b1324a848f0b9")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mission06_Steele")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mission06_Steele")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
